@@ -1,0 +1,10 @@
+{
+  "name": "com.drafts.dotween",
+  "version": "0.0.1",
+  "displayName": "Drafts - DoTween",
+  "author": {
+    "name": "Drafts",
+    "email": "iagofonteles1@gmail.com"
+  },
+  "hideInEditor": false
+}

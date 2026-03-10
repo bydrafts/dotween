@@ -1,0 +1,16 @@
+{
+    "name": "DraftsDoTween",
+    "rootNamespace": "",
+    "references": [
+        "GUID:62ccb5ecee1cd8c4e9d92fe50b3a9fae"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
